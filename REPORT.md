@@ -42,12 +42,12 @@ Removing an ID from a name or category list is O(k), where k is the list length.
 From n=100 to 500 (5x), linear search comparisons grow 5x and sort comparisons about 25x, matching O(n) and O(n²). Hash lookup stays near constant. Insertion sort does fewer comparisons than bubble sort on the same input. Times vary by machine.
 
 ## Screenshots
-![Report form](screenshots/form.png)
-![Search and sort](screenshots/search.png)
-![Possible matches](screenshots/matches.png)
-![Claim queue](screenshots/claim.png)
-![Returned item](screenshots/returned.png)
-![Performance](screenshots/performance.png)
+![Report form](form.png)
+![Search and sort](search.png)
+![Possible matches](matches.png)
+![Claim queue](claim.png)
+![Returned item](returned%20-%20Copy.png)
+![Performance](performance.png)
 
 ## Limitations
 Single shared reviewer key, no user accounts, one server process, word-overlap matching only, temporary storage on free hosting.
