@@ -16,4 +16,4 @@ The free plan's disk is temporary, so added records reset on restart or redeploy
 ## Features and DSA logic
 Report, search, sort and match items; claim queue, undo delete (reviewer), performance table. See REPORT.md and dsa.py.
 
-Live URL: _add after deploying_
+[Live URL: _add after deploying_](https://campusfind-jhut.onrender.com)
