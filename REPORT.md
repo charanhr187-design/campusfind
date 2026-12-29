@@ -53,4 +53,4 @@ From n=100 to 500 (5x), linear search comparisons grow 5x and sort comparisons a
 Single shared reviewer key, no user accounts, one server process, word-overlap matching only, temporary storage on free hosting.
 
 ## Methodology
-Built the structures first, then routes and pages, then tested with seeded synthetic data.
+The code and first draft of this report were generated with an AI assistant (Claude) from the problem statement. I set up the environment, ran and tested the features, recorded performance on my laptop, took screenshots and deployed the app.
