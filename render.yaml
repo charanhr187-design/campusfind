@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: campusfind
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn -w 1 app:app
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: REVIEW_KEY
+        sync: false
